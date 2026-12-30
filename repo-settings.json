@@ -1,0 +1,13 @@
+{
+  "name": "rankedbytask",
+  "description": "Ranked By Task: AI tools ranked by task, plus guides and open data.",
+  "homepage": "https://rankedbytask.com",
+  "topics": [
+    "ai",
+    "ai-tools",
+    "artificial-intelligence",
+    "productivity",
+    "open-data"
+  ],
+  "social_preview": "assets/header.png"
+}
